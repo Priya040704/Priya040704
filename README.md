@@ -1,164 +1,65 @@
 ## Hi there 👋
+Act as an expert GitHub profile designer, personal branding strategist, and technical portfolio writer.
 
+Create a beautiful, modern, professional, and visually engaging GitHub Profile README.md for me.
 
-Create a beautiful, modern, professional, and visually engaging GitHub Profile README.md for Priyanka Biswas Priya, an undergraduate Agriculture student at Sher-e-Bangla Agricultural University (SAU), Bangladesh.
+My Profile
 
-My GitHub profile should communicate my academic background, interests, projects, technical learning journey, and personality. It should look polished and internationally professional while maintaining a personal touch.
+- Name: Priyanka Biswas Priya
+- Location: Bangladesh
+- Education: B.Sc. in Agriculture (Honours), Sher-e-Bangla Agricultural University
+- Interests: Climate change, sustainability, environmental innovation, technology, digital creativity, and problem-solving.
+- Areas of exploration: Climate science, climate governance, environmental projects, video editing, digital content creation, and creative technology.
 
-1. Header
+My Achievements & Experiences
 
-- A visually attractive welcome heading: "Hi, I'm Priyanka Biswas Priya!"
-- Add a short tagline: "Exploring Sustainability, Innovation & Technology."
-- Include a short introduction.
-- Use clean Markdown and optionally a dynamic typing SVG animation.
-- Add social badges for LinkedIn, GitHub, and Email using editable placeholders.
+Include sections to showcase:
 
-2. About Me
+- Climate Science Olympiad 2024
+- EduPro Green Talent Award 2025
+- Global Green Talent Award 2026
+- Youth climate engagement and climate negotiation interests
+- Miyawaki forest and rainwater conservation projects
+- The Living Lung – an algae-based air purification and smart moss wall project inspired by LIQUID3.
+- Terracore AquaPure – a rooftop rainwater harvesting and groundwater recharge project.
 
-Introduce me as:
+Design Requirements
 
-- An undergraduate Agriculture student at Sher-e-Bangla Agricultural University, Bangladesh.
-- Interested in climate change, sustainability, environmental innovation, and climate governance.
+1. Create a visually impressive GitHub README using Markdown and GitHub-supported HTML.
+2. Use a clean, modern aesthetic with a combination of dark backgrounds, green accents, and subtle blue highlights.
+3. Add an attractive introduction banner.
+4. Include a short, memorable personal introduction.
+5. Add a "What I'm Interested In" section with icons.
+6. Create a "Projects & Innovations" section with project descriptions and technology tags.
+7. Add an "Achievements & Recognition" section.
+8. Include a "Currently Learning" section.
+9. Add GitHub statistics cards, contribution streaks, and language statistics using reliable, working services.
+10. Add social media and professional contact buttons (leave placeholders for links I haven't provided).
+11. Include a section called "Beyond Academics" highlighting creativity, digital content creation, and continuous learning.
+12. Add a visitor counter if a reliable service is available.
+13. Use emojis strategically, without making the profile look childish.
+
+Personal Branding
+
+My profile should communicate that I am:
+
+- Curious and ambitious.
+- Interested in connecting agriculture, climate science, sustainability, and technology.
 - Passionate about developing practical solutions to environmental challenges.
-- Interested in learning technology, digital tools, and creative problem-solving.
-- An enthusiastic learner who enjoys interdisciplinary collaboration.
+- Exploring opportunities for international collaboration and professional growth.
 
-3. Areas of Interest
+Important Instructions
 
-Create visually attractive badges or bullet points for:
+- Do not invent achievements, technical skills, certifications, or programming languages.
+- Do not portray me as an experienced software developer.
+- Keep the writing authentic, confident, and professional.
+- Make the README suitable for international audiences, universities, scholarship committees, and potential collaborators.
+- Use concise descriptions rather than long paragraphs.
+- Make all Markdown and HTML syntax GitHub-compatible.
+- Ensure all external image and statistics URLs follow their respective services' current formats.
+- Use placeholders wherever personal links or additional information are required.
 
-- Climate Change & Climate Governance
-- Environmental Sustainability
-- Nature-Based Solutions
-- Sustainable Agriculture
-- Biodiversity Conservation
-- Environmental Technology
-- Climate Negotiations
-- Digital Creativity
-
-4. Featured Projects
-
-Showcase my projects in attractive project cards or tables.
-
-The Living Lung
-
-- Algae-based photobioreactor.
-- Smart moss walls.
-- Urban air pollution mitigation.
-- IoT-based environmental monitoring.
-- Inspired by LIQUID3.
-
-TerraCore AquaPure
-
-- Rainwater harvesting.
-- Groundwater recharge.
-- Water filtration.
-- Sustainable water management.
-
-Miyawaki Forest Initiative
-
-- Urban greening.
-- Native biodiversity.
-- Nature-based solutions.
-
-Include project descriptions, technologies, repository links, and images as editable placeholders. Do not invent GitHub repositories or links.
-
-5. Achievements
-
-Include:
-
-- Climate Science Olympiad 2024.
-- EduPro Green Talent Award 2025.
-- EduPro Global Green Talent Award 2026.
-
-Display these in a clean achievement section.
-
-6. Tech Stack & Tools
-
-Create categorized technology badges.
-
-Currently exploring:
-
-- Python
-- Git
-- GitHub
-- Markdown
-- HTML
-- CSS
-- JavaScript
-
-Also include editable sections for future technologies and tools.
-
-Do not imply advanced proficiency in technologies I am still learning.
-
-7. Currently Learning
-
-Create a section titled "What I'm Learning Now" with:
-
-- Programming and computational thinking.
-- Data analysis.
-- Git and GitHub.
-- Digital creativity and video editing.
-- Environmental technology and innovation.
-
-8. GitHub Statistics
-
-Include optional GitHub widgets:
-
-- GitHub Stats.
-- Most Used Languages.
-- GitHub Streak.
-- Contribution Graph.
-
-Use reliable, currently supported public widget URLs. Make the GitHub username easy to replace.
-
-9. Beyond Academics
-
-Show my creative side:
-
-- Arts and crafts.
-- Video editing.
-- Singing.
-- Creative content creation.
-- Visual storytelling.
-
-10. Connect With Me
-
-Create attractive social badges for:
-
-- LinkedIn
-- Email
-- GitHub
-
-Use placeholders for URLs and email addresses. Never fabricate contact information.
-
-11. Design Requirements
-
-- Use professional GitHub-compatible Markdown.
-- Use HTML only where GitHub README supports it.
-- Use shields.io badges.
-- Use a cohesive forest-green, white, and neutral aesthetic where possible.
-- Use horizontal separators and balanced spacing.
-- Avoid excessive emojis and unnecessary animations.
-- Ensure mobile readability.
-- Make the README visually impressive without making it cluttered.
-- Ensure all external image and widget URLs are valid or clearly marked as placeholders.
-- Provide the complete, ready-to-paste README.md source code.
-- Add comments indicating which information I should customize.
-
-The final result should look like the GitHub profile of an ambitious interdisciplinary student interested in sustainability, technology, innovation, and global opportunities.
-**Priya040704/Priya040704** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-Personal Portfolio
-
-My personal portfolio website:
-🌐 Portfolio: https://priya-climate-portfolio.lovable.app/
-
-Add a prominent, attractive website badge in the header using Shields.io:
-
-""Portfolio" (https://img.shields.io/badge/Portfolio-Visit%20My%20Website-2E6B50?style=for-the-badge&logo=googlechrome&logoColor=white)" (https://priya-climate-portfolio.lovable.app/)
-
-Connect With Me
-
+Output: Provide the complete, ready-to-paste README.md source code in a single code block, followed by simple instructions on how to customize and publish it on GitHub.
 Include the following links:
 
 - 🌐 Portfolio: https://priya-climate-portfolio.lovable.app/
