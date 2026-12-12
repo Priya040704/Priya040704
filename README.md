@@ -1,6 +1,5 @@
 ## Hi there 👋
 
-<!--Act as an expert GitHub profile designer and Markdown developer.
 
 Create a beautiful, modern, professional, and visually engaging GitHub Profile README.md for Priyanka Biswas Priya, an undergraduate Agriculture student at Sher-e-Bangla Agricultural University (SAU), Bangladesh.
 
